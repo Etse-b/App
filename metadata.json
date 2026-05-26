@@ -1,0 +1,6 @@
+{
+  "name": "BigSpace",
+  "description": "A premium Jodel replica with local feeds, anonymous replies, upvote scores, and AI upgrades like City Vibe Summaries and AI Jodel Companions disguised in an immersive design.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
